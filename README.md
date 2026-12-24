@@ -4,7 +4,7 @@ Multi-page web prototype built iteratively during a summer internship (Weeks 1�
 
 Companion presentation deck (archived): [agate-presentation](https://github.com/lazyasz/agate-presentation).
 
-> **Scope & attribution note:** Front-end prototype only. Authentication and persistence run locally in browser `localStorage` with mock demo accounts (`js/db.js`)—not a live backend or real credential store. Code reflects internship work and assisted prototyping.
+> **Scope note:** Front-end prototype only. Authentication and persistence run locally in browser `localStorage` with mock demo accounts (`js/db.js`)—not a live backend or real credential store.
 
 ## Key Artifacts
 
