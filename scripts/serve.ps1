@@ -10,7 +10,7 @@ try {
     exit 1
 }
 
-$baseDir = Get-Location
+$baseDir = Get-Item (Split-Path -Parent $PSScriptRoot)
 
 while ($listener.IsListening) {
     try {
