@@ -42,7 +42,7 @@ App.DB = (() => {
   function init() {
     if (!localStorage.getItem('ag_tournaments')) setStore('ag_tournaments', TOURNAMENTS);
     if (!localStorage.getItem('ag_users')) {
-      // Seed default accounts
+      // Seed demo-only client-side accounts (localStorage, not real credentials)
       setStore('ag_users', [
         { id: 'admin', username: 'admin', email: 'admin@agate.gg', password: 'Password123!', role: 'admin', created: new Date().toISOString() },
         { id: 'u1', username: 'pro_gamer', email: 'gamer@agate.gg', password: 'Password123!', role: 'player', gamertag: 'xBlaze#1337', preferredGame: 'valorant', created: new Date().toISOString() }
